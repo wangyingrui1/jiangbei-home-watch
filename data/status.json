@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T08:48:03.815Z",
-  "lastSuccessfulCheckAt": "2026-11-29T08:48:03.815Z",
+  "checkedAt": "2026-11-30T09:52:47.366Z",
+  "lastSuccessfulCheckAt": "2026-11-30T09:52:47.366Z",
   "latestSoldDate": "2026-09-12",
   "totalRecords": 80,
   "newRecords": 0,
   "discoveryOnly": false,
-  "discoveryNewRecords": 1,
+  "discoveryNewRecords": 0,
   "pendingCandidateCount": 157,
   "latestCandidateSoldDate": "2026-09-30",
   "coverage": "partial_public_platform_sample",
@@ -16,7 +16,7 @@
       "id": "weinisishuicheng",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/weinisishuicheng/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 10,
@@ -34,20 +34,20 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "94518ad5d1dfe0b6e73c880c9d21a0e8e00c4657b5a8ac5e4ecfc102cd32199d",
+      "responseSha256": "1cf4d63dd0d9ab5205c0a144fa880566834f2ae8693bb1beea4d5a7b99fb06b7",
       "message": "正式新增 0 条；发现 11 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "tianruncheng-latest",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/tianruncheng/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 14,
       "newRecords": 0,
       "discoveryCount": 13,
-      "discoveryNewRecords": 1,
+      "discoveryNewRecords": 0,
       "rejected": {
         "non_exact_price": 3
       },
@@ -57,14 +57,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "9fbb3e2dbc850a32bd1cf698d926a7f4e0ebd2ed4d53ac9a407f693c2ee048d3",
-      "message": "正式新增 0 条；发现 13 条待审核候选（新入队 1 条）。"
+      "responseSha256": "31c5f62418ade81a237b0411075c48ec412842592871b138ac1ea45e09b47920",
+      "message": "正式新增 0 条；发现 13 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "tianruncheng-reviewed",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/tianruncheng/a3o3/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 11,
@@ -80,14 +80,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "f5538ea39d7908b8b3004329a0c63e008dae3b637bfb9a4a097aff955dc00d13",
+      "responseSha256": "acaa93861cd203748d02a41efb0bad81409a20778c8263f07c6817e7ca32e6ed",
       "message": "正式新增 0 条；发现 18 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "mingfa-latest",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/mingfabinjiang/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 3,
@@ -104,14 +104,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "65dfb9904739486fb51069ceac725ffcd5e8933a330055606fbf6573689b271e",
+      "responseSha256": "d913a41b43f316a1c1689a1a721bde712f032f0c5294c8bf1d52449a65594c64",
       "message": "正式新增 0 条；发现 17 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "mingfa-reviewed",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/mingfabinjiang/o1n2/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 12,
@@ -127,22 +127,22 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "647c1c745f8ca8405fc61f4244d83900ced73e7016565b8e5753b321bfa69b0d",
+      "responseSha256": "3c3673c574f7039ab7cc08e0cd014efcfcc053e5b25d3d332915136c31026f71",
       "message": "正式新增 0 条；发现 17 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "xuri-latest",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/xuriaishangcheng/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 2,
       "newRecords": 0,
-      "discoveryCount": 23,
+      "discoveryCount": 22,
       "discoveryNewRecords": 0,
       "rejected": {
-        "non_exact_price": 4,
+        "non_exact_price": 5,
         "unrecognized_title": 1
       },
       "robots": {
@@ -151,14 +151,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "94c9674520e79f66c7adeaf0722ed269bb74f5d706e4b430d3d56d1ee9d4e6b7",
-      "message": "正式新增 0 条；发现 23 条待审核候选（新入队 0 条）。"
+      "responseSha256": "1794a0db3cc37701de6f0112a7993a40374e4f0c7ffa922a5e38055896e155dc",
+      "message": "正式新增 0 条；发现 22 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "xuri-reviewed",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/xuriaishangcheng/a4p3/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 4,
       "acceptedCount": 3,
@@ -172,14 +172,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "02ab3a5533bce6a3f387e4bf5fbc8ef1c0e28ae61f102bc097519ec18ecb1bb9",
+      "responseSha256": "6cde7ed07a83698483d82f56869530e2179b986a1d15670ab2f5e562b7bd6231",
       "message": "正式新增 0 条；发现 1 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "gaoxin",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/gaoxin/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 17,
@@ -197,22 +197,22 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "03cebdaedf7048b4b51aa9ea9fa8c72505bad650c13b709d1ae107b2ecce0b88",
+      "responseSha256": "79e9e4c568fb9f94e3bbb6ef3cdc5dd3eb0a825532e3e2ae272c65067ce54b1e",
       "message": "正式新增 0 条；发现 5 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "jiangpu",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/jiangpu/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 1,
       "newRecords": 0,
-      "discoveryCount": 9,
+      "discoveryCount": 8,
       "discoveryNewRecords": 0,
       "rejected": {
-        "non_exact_price": 12,
+        "non_exact_price": 13,
         "unrecognized_title": 1,
         "outside_budget": 6,
         "budget_boundary_rounded": 1
@@ -223,14 +223,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "bf1c7169a40a35ae23a294cfd78cf0b1571b2f458a8b8d00011fda0d1848e732",
-      "message": "正式新增 0 条；发现 9 条待审核候选（新入队 0 条）。"
+      "responseSha256": "7e5079b28c6d7237e2efd3c69ddf838a4c57b0638200942404b9d7157f8b438b",
+      "message": "正式新增 0 条；发现 8 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "jiangpu-reviewed-n4",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/jiangpu/n4/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -244,14 +244,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "4f21708e9b0669b9cd744432cf33f594998cfb75eca7448e1bf0b1fa425b36f7",
+      "responseSha256": "49439c66abfc55bfa8d9c0cb431857357ed5a48c9b7c8b9b8155faf0a12d1413",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "pukou-discover-1",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/pukouqu/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -265,14 +265,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "e3fd808ab48f25254d7f30a7d62dd95a8b93d6bf5642d8db952295e3b8ed9ac0",
+      "responseSha256": "7d9f39cd2c7b235ab38afbb9f4ddf6f8ddc6e366394d73fd40a52455de6af1b8",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "pukou-discover-2",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/pukouqu/n2/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -286,14 +286,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "ebfb619be081e75cc51a0aeca67c5683e580006e85e1448b8eced32baf76c0a4",
+      "responseSha256": "54e1d70aa2d080598b77af56fbc3f977e040e09b4d97dedfe8ed8a96917537ba",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "pukou-discover-3",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/pukouqu/n3/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -307,14 +307,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "152c9639a18c627632401889d6388e8455e7193ccf4ca05c256aeaa81c415b52",
+      "responseSha256": "927740fe18303573ad7c4d233189fca0f7f84f73596c7492b0b243d9329141aa",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "pukou-80-120-1",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/pukouqu/p3/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -328,14 +328,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "17b0da2e0ba954d263273bf42ccf02bd48d5941763fe430da49cbaf87335052d",
+      "responseSha256": "9dd859ed0ed996e3a5af19ce806b2b35d140968e74434f14711313015075dff2",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "pukou-80-120-2",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/pukouqu/p3/n2/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -349,14 +349,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "ae397824e6512765b7ae7fd4c3d652a6ebbfa526d08b1757424bfcee0a9e45a1",
+      "responseSha256": "27f0f938b8521dbd192803e5d3136d0ddc0dd0c3a7a667012fa1b0e6ced254ec",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "pukou-80-120-3",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/pukouqu/p3/n3/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -370,22 +370,22 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "203d6c75e3fa9aefad3483bf32568bdfc87e7f0dd2b4ba8e5fff366cb9d5e500",
+      "responseSha256": "21489d4de6fc3d64381bbb69c6ed704e337e18b48e6141d5fb1b71c6c366e0c0",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "pukou-120-150-1",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/pukouqu/p4/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 8,
       "newRecords": 0,
-      "discoveryCount": 15,
+      "discoveryCount": 14,
       "discoveryNewRecords": 0,
       "rejected": {
-        "non_exact_price": 4,
+        "non_exact_price": 5,
         "budget_boundary_rounded": 3
       },
       "robots": {
@@ -394,14 +394,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "68d6b2e4a0407afba8b449b2e0a7359c1b0cae273022ea8ea6e42d94c939120c",
-      "message": "正式新增 0 条；发现 15 条待审核候选（新入队 0 条）。"
+      "responseSha256": "205159f4335846a95cc262c2d75464fc4a49034a7c1934a84b56766b0a74e1f6",
+      "message": "正式新增 0 条；发现 14 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "pukou-120-150-2",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/pukouqu/p4/n2/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 5,
@@ -417,14 +417,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "f10ba8e4dfddd41235d657af4c02581ca8fc72a98e07c25015a6d244ba205442",
+      "responseSha256": "3ec5b528a659f79adbb4f00cfa08ed75774dd88c3bfe5a52befc9fcbde22234d",
       "message": "正式新增 0 条；发现 21 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "pukou-120-150-3",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/pukouqu/p4/n3/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 30,
       "acceptedCount": 5,
@@ -440,14 +440,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "e8c890648c2fd6909a741553e676db1eb643bba63ecbd9fda61f29d79f03c360",
+      "responseSha256": "2f08caf038c0df4731d1f34b2c6a4d8242cebcb708360c1d317216b0ac11222d",
       "message": "正式新增 0 条；发现 22 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "gaoxin-discover-2",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/gaoxin/n2/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -461,14 +461,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "2b1f4d952722664f2a7f89dd7b971053016aa4387fa8c4805d71798ed0f19883",
+      "responseSha256": "bbe174b6c243e67335247a43293dc806de54f4ad106ca860a527ee0083941b44",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "gaoxin-discover-3",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/gaoxin/n3/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -482,14 +482,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "957eec27e411022bf7a552b58db10d9b5984b20b79d51aeace447ff3703a947f",
+      "responseSha256": "280d0c9d0cf0c612863d1d2f405daebd80276a12265dc2d76adb97ad3e7c9200",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "jiangpu-discover-2",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/jiangpu/n2/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -503,14 +503,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "eb2dca341a0673c7eb294bd69a04b86aa908d5380b98fd7e3c948c4022605893",
+      "responseSha256": "842ded0a5df668feb98e09383ecc4950227ad10e434b7397116478b1612a9205",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "jiangpu-discover-3",
       "name": "我爱我家南京",
       "url": "https://nj.5i5j.com/solds/jiangpu/n3/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -524,14 +524,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "ae4995c2efd6fccf84a27a37e9b0da42a440b2d210a9954136d072daf588df39",
+      "responseSha256": "5aedde14d8bac67dbeae4bb784c3d727737d11493fad9b9e3ef030fafaf9bb05",
       "message": "Page title does not identify a completed-sale page"
     },
     {
       "id": "beike-public",
       "name": "贝壳南京公开成交入口",
       "url": "https://m.ke.com/nj/chengjiao/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -545,7 +545,7 @@
       "id": "lianjia-public",
       "name": "链家南京公开成交入口",
       "url": "https://nj.lianjia.com/chengjiao/",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -559,7 +559,7 @@
       "id": "xiaohongshu-public",
       "name": "小红书公开笔记入口",
       "url": "https://www.xiaohongshu.com/explore",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "blocked",
       "candidateCount": 0,
       "acceptedCount": 0,
@@ -573,7 +573,7 @@
       "id": "fang-2485744",
       "name": "房天下南京",
       "url": "https://m.fang.com/chengjiao/nanjing/EX_2485744.html",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 1,
       "acceptedCount": 0,
@@ -587,14 +587,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "223eb9d5d78b21474e244ebdf961cbb5cead74579a9253fab8ad88cc3cd6dce3",
+      "responseSha256": "9f60ee2d072aa6a5864bed88da649078c3769edaf2419160ab2e2e71bec9fb47",
       "message": "正式新增 0 条；发现 0 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "fang-2494990",
       "name": "房天下南京",
       "url": "https://m.fang.com/chengjiao/nanjing/EX_2494990.html",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 1,
       "acceptedCount": 0,
@@ -608,14 +608,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "4e70271f0202f6cc0a67a114fe65b399e1deb8f3222c482ecd4384e8154283f1",
+      "responseSha256": "7564b1854b90357e4c0e0d99e52fccb10b5acdc60c2878e321420efebdb9060a",
       "message": "正式新增 0 条；发现 0 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "fang-2507786",
       "name": "房天下南京",
       "url": "https://m.fang.com/chengjiao/nanjing/EX_2507786.html",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 1,
       "acceptedCount": 0,
@@ -629,14 +629,14 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "ac0d56ead8200d912de5f53b77a79f6f051f756da456c16b3263b59a8fbdff25",
+      "responseSha256": "b6eed8ed6364758ed6539e2ffb91d2ebe2abe06c34921d35cb1d8dd6a3101ac4",
       "message": "正式新增 0 条；发现 0 条待审核候选（新入队 0 条）。"
     },
     {
       "id": "fang-2492501",
       "name": "房天下南京",
       "url": "https://m.fang.com/chengjiao/nanjing/EX_2492501.html",
-      "checkedAt": "2026-11-29T08:48:03.815Z",
+      "checkedAt": "2026-11-30T09:52:47.366Z",
       "status": "ok",
       "candidateCount": 1,
       "acceptedCount": 0,
@@ -650,7 +650,7 @@
         "crawlDelaySeconds": 0
       },
       "httpStatus": 200,
-      "responseSha256": "e9deda0713a6b421b4259a9d2df34339dcfe4091146899ac84e1e5f9cc013041",
+      "responseSha256": "99d5340e292a872e1f62c836b9019cd932505efc2e3dedd67c8ed178ea34bfc8",
       "message": "正式新增 0 条；发现 0 条待审核候选（新入队 0 条）。"
     }
   ],
