@@ -6,6 +6,31 @@
   "verificationNote": "平台披露历史成交，不等同于合同、契税或官方网签逐套核验。",
   "records": [
     {
+      "id": "5i5j-46875345",
+      "communityId": "mingfa",
+      "communityName": "明发滨江新城",
+      "platformCommunityName": "明发滨江新城大三期",
+      "sector": "桥北",
+      "totalPriceWan": 103,
+      "totalPricePrecision": "platform_display_rounded",
+      "platformUnitPriceYuan": 9111,
+      "areaSqm": 113.05,
+      "layout": "3室1厅1卫",
+      "soldDate": "2026-10-07",
+      "orientation": "南",
+      "source": {
+        "name": "我爱我家南京",
+        "url": "https://nj.5i5j.com/sold/46875345.html",
+        "listUrl": "https://nj.5i5j.com/solds/mingfabinjiang/",
+        "evidenceUrl": "https://nj.5i5j.com/solds/mingfabinjiang/",
+        "observedAt": "2026-12-06T08:52:40.646Z",
+        "evidence": "明发滨江新城大三期 3室1厅1卫，113.05㎡，成交日期 2026-10-07，平台披露成交总价（显示值） 103万元；采自 https://nj.5i5j.com/solds/mingfabinjiang/"
+      },
+      "verification": "platform_reported",
+      "image": null,
+      "floorplan": null
+    },
+    {
       "id": "5i5j-46060401",
       "communityId": "mingfa",
       "communityName": "明发滨江新城",
