@@ -2077,6 +2077,31 @@
       "reviewEvidence": "公开来源的明确成交总价、日期、面积和户型已逐项核对；不是挂牌价格。"
     },
     {
+      "id": "5i5j-46693395",
+      "communityId": "mingfa",
+      "communityName": "明发滨江新城",
+      "platformCommunityName": "明发滨江新城大三期",
+      "sector": "桥北",
+      "totalPriceWan": 108,
+      "totalPricePrecision": "platform_display_rounded",
+      "platformUnitPriceYuan": 9390,
+      "areaSqm": 115.01,
+      "layout": "3室2厅1卫",
+      "soldDate": "2026-02-07",
+      "orientation": "南北",
+      "source": {
+        "name": "我爱我家南京",
+        "url": "https://nj.5i5j.com/sold/46693395.html",
+        "listUrl": "https://nj.5i5j.com/solds/mingfabinjiang/o1n2/",
+        "evidenceUrl": "https://nj.5i5j.com/solds/mingfabinjiang/o1n2/",
+        "observedAt": "2026-12-19T06:13:33.248Z",
+        "evidence": "明发滨江新城大三期 3室2厅1卫，115.01㎡，成交日期 2026-02-07，平台披露成交总价（显示值） 108万元；采自 https://nj.5i5j.com/solds/mingfabinjiang/o1n2/"
+      },
+      "verification": "platform_reported",
+      "image": null,
+      "floorplan": null
+    },
+    {
       "id": "5i5j-46706762",
       "communityId": "zhaoshanglanxigu2",
       "communityName": "招商兰溪谷（二期）",
